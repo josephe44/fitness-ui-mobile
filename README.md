@@ -1,6 +1,6 @@
 # Fitness App UI - React Native & Expo
 
-![App Preview](./screenshot.png)
+![App Preview](./screenshot.jpeg)
 
 A striking, premium dark-themed mobile UI for a fitness and workout tracking application. Built completely from scratch using **React Native**, **Expo Router**, and modern UI techniques, this project faithfully replicates a high-end Dribbble-style UI design.
 
